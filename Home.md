@@ -29,5 +29,12 @@ As far as the developers are aware, there is not a ready-made tool to do exactly
 - We shall code with good style.  We will use automated code processing tools to ensure that best practices are followed regarding code style, to reduce the difficulty in maintaining the code.
 - We shall help the community by publishing this code under a permissive open source license.  This ensures that future developers, and possibly those with other councils, do not find themselves bound by copyright restrictions should future alterations be required.
 
+## Roadmap
+
+- Iteration 1 - Feature.  Read only by users: view on web or print.
+- Iteration 2 - Maintenance. Faculty/admin export and import of data via. CSV.
+- Iteration 3 - Feature. Course catalog and viewing online meeting information.
+- Iteration 4 - Maintenance. Faculty can update individual record metadata, such as completions for students who attended class.
+
 ## Demos
 * [[Demo June 8, 2020]] - initial proof of concept
