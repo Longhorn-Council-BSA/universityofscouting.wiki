@@ -3,22 +3,12 @@ Welcome to the universityofscouting wiki!
 ## Scope
 Volunteers registered with Longhorn Council will be able to view past University of Scouting transcript data (if such data is available) and see classes and scheduled for the current year.
 
-## Deliverables
+## Iteration 1 Deliverables
 - A registered member can login to the site using information which he/she already knows
 - A registered member can view available transcript data on a desktop or mobile device
 - A registered member can print past transcript data in a format resembling that of a university transcript
 - A registered member can view current class schedules on a desktop or mobile device
 - A registered member can view zoom login information for registered classes, if available
-
-## Outstanding Questions
-- What login method is appropriate?
-- How much data PII (if any) can be stored in an online database outside of BSA systems?
-- How will data be maintained in an ongoing manner by UoS staff?
-- How will zoom login information be posted?
-- Is it necessary to account for multiple sections or sessions of a single class when displaying zoom information?
-- How will signup information be exported from BlackPug to this database?
-- Is any signoff or approval of data necessary?
-- What features need to be included that are not listed above?
 
 ## Development
 As far as the developers are aware, there is not a ready-made tool to do exactly what we need that also provides a positive user experience.  As such, something custom must be created.  Custom tools are always a risk in volunteer-run organizations, so we strive to abide by the following principles as best we can, to ensure that someone else will be able to pick up the baton, should it ever fall from our hands.
