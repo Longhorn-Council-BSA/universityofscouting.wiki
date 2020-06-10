@@ -7,8 +7,6 @@ Volunteers registered with Longhorn Council will be able to view past University
 - A registered member can login to the site using information which he/she already knows
 - A registered member can view available transcript data on a desktop or mobile device
 - A registered member can print past transcript data in a format resembling that of a university transcript
-- A registered member can view current class schedules on a desktop or mobile device
-- A registered member can view zoom login information for registered classes, if available
 
 ## Development
 As far as the developers are aware, there is not a ready-made tool to do exactly what we need that also provides a positive user experience.  As such, something custom must be created.  Custom tools are always a risk in volunteer-run organizations, so we strive to abide by the following principles as best we can, to ensure that someone else will be able to pick up the baton, should it ever fall from our hands.
