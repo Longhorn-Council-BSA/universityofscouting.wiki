@@ -4,16 +4,16 @@ Welcome to the universityofscouting wiki!
 Volunteers registered with Longhorn Council will be able to view past University of Scouting transcript data (if such data is available) and see classes and scheduled for the current year.
 
 ## Iteration 1 Deliverables
-- A registered member can login to the site using information which he/she already knows
-- A registered member can view available transcript data on a desktop or mobile device
-- A registered member can print past transcript data in a format resembling that of a university transcript
+- Complete - A registered member can login to the site using information which he/she already knows
+- Complete - A registered member can view available transcript data on a desktop or mobile device
+- Complete - A registered member can print past transcript data in a format resembling that of a university transcript
 
-## Iteration 2
+## Iteration 2 Deliverables
 Skipped.  MongoDB.com and Compass will be used to manage data in the immediate term.
 
-## Iteration 3
-- A registered user can view courses they are signed up for
-- A registered user can see times, physical, and online meeting places for courses they are signed up for
+## Iteration 3 Deliverables
+- Complete - A registered user can view courses they are signed up for
+- Complete - A registered user can see times, physical, and online meeting places for courses they are signed up for
 
 ## Development
 As far as the developers are aware, there is not a ready-made tool to do exactly what we need that also provides a positive user experience.  As such, something custom must be created.  Custom tools are always a risk in volunteer-run organizations, so we strive to abide by the following principles as best we can, to ensure that someone else will be able to pick up the baton, should it ever fall from our hands.
