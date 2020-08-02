@@ -44,7 +44,7 @@ Use the following schema for your CSVs in order to format them appropriately to 
 ** 3 - completed
 
 {|
-! memberID !! councilID !! date !! type !! title !! credits !! instructor !! location !! delivery !! status
+! memberID !! councilID !! date !! type !! title !! credits !! instructor !! physical !! online !! status
 |-
 | 12341234 || 662 || 2018-11-01T09:00:00.000-06:00 || 1 || "CUB101 Some Learning" || 1 || "Professor Smith" || "" || "Zoom: http://zoom.us/123/123" || 3
 |-
