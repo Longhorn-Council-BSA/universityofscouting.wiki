@@ -1,0 +1,50 @@
+Use the following schema for your CSVs in order to format them appropriately to load into the database:
+
+== Collections: members ==
+
+* memberID - an integer between 0 and 9223372036854775807
+* councilID - an integer betweeen 0 and 2147483647 - represents the [https://en.wikipedia.org/w/index.php?title=List_of_councils_(Boy_Scouts_of_America) numeric ID] for the council
+* firstName - a string
+* lastName - a string
+* access - an integer containing one of the following values
+** 1 - regular user - access to view own records
+** 10 - faculty - access to view all records and take attendance
+** 100 - administration staff - access to view/edit all records
+** 1000 - technology admin - all access
+
+{|
+! memberID !! councilID !! firstName !! lastName !! access
+|-
+| 12341234 || 662 || John || Doe || 1
+|-
+| 11112222 || 571 || Another || User || 1
+|-
+| 43214321 || 662 || Professor || Smith || 10
+|}
+
+== Collections: registrations ==
+
+* memberID - an integer between 0 and 9223372036854775807
+* councilID - an integer between 0 and 2147483647 - represents the [https://en.wikipedia.org/w/index.php?title=List_of_councils_(Boy_Scouts_of_America) numeric ID] for the council
+* date - an ISO-8601 formatted date (this is UTC unless a timezone is specified)
+* type - an integer containing one of the following values
+** 0 - notation (does not show on transcript)
+** 1 - course
+** 2 - degree
+* title - a string
+* credits - an integer between 0 and 2147483647
+* status - an integer containing one of the following values
+** 0 - hidden/removed
+** 1 - registered
+** 2 - attended
+** 3 - completed
+
+{|
+! memberID !! councilID !! date !! type !! title !! credits !! status
+|-
+| 12341234 || 662 || 2018-11-01T09:00:00.000-06:00 || 1 || "CUB101 Some Learning" || 1 || 3
+|-
+| 12341234 || 662 || 2018-11-01T10:00:00.000-06:00 || 1 || "CUB102 More Knowledge" || 1 || 3
+|-
+| 12341234 || 662 || 2018-11-01T11:00:00.000-06:00 || 1 || "ECO105 Trash Your Trash" || 1 || 3
+|}
