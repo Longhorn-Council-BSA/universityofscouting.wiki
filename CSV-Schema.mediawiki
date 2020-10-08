@@ -2,11 +2,11 @@ Use the following schema for your CSVs in order to format them appropriately to 
 
 == Collections: members ==
 
-* memberID - an integer between 0 and 9223372036854775807
-* councilID - an integer betweeen 0 and 2147483647 - represents the [https://en.wikipedia.org/w/index.php?title=List_of_councils_(Boy_Scouts_of_America) numeric ID] for the council
-* firstName - a string
-* lastName - a string
-* access - an integer containing one of the following values
+* memberID (required) - an integer between 0 and 9223372036854775807
+* councilID (required) - an integer betweeen 0 and 2147483647 - represents the [https://en.wikipedia.org/w/index.php?title=List_of_councils_(Boy_Scouts_of_America) numeric ID] for the council
+* firstName (required) - a string
+* lastName (required) - a string
+* access (required) - an integer containing one of the following values
 ** 1 - regular user - access to view own records
 ** 10 - faculty - access to view all records and take attendance
 ** 100 - administration staff - access to view/edit all records
@@ -24,20 +24,20 @@ Use the following schema for your CSVs in order to format them appropriately to 
 
 == Collections: registrations ==
 
-* memberID - an integer between 0 and 9223372036854775807
-* councilID - an integer between 0 and 2147483647 - represents the [https://en.wikipedia.org/w/index.php?title=List_of_councils_(Boy_Scouts_of_America) numeric ID] for the council
-* date - an [https://en.wikipedia.org/wiki/ISO_8601 ISO-8601 formatted date] (this is UTC unless a timezone is specified)
-* type - an integer containing one of the following values
+* memberID (required) - an integer between 0 and 9223372036854775807
+* councilID (required) - an integer between 0 and 2147483647 - represents the [https://en.wikipedia.org/w/index.php?title=List_of_councils_(Boy_Scouts_of_America) numeric ID] for the council
+* date (required) - an [https://en.wikipedia.org/wiki/ISO_8601 ISO-8601 formatted date] (this is UTC unless a timezone is specified)
+* type (required) - an integer containing one of the following values
 ** 0 - notation (does not show on schedule or transcript)
 ** 1 - course
 ** 2 - degree
 ** 3 - non-credit activity (shows on schedule but not transcript)
-* title - a string
-* credits - an integer between 0 and 2147483647
+* title (required) - a string
+* credits (required) - an integer between 0 and 2147483647
 * instructor - a string
 * physical - a string - physical delivery meeting information
 * online - a string - online delivery information
-* status - an integer containing one of the following values
+* status (required) - an integer containing one of the following values
 ** 0 - hidden/removed
 ** 1 - registered
 ** 2 - attended
