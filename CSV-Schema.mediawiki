@@ -1,6 +1,6 @@
 Use the following schema for your CSVs in order to format them appropriately to load into the database.
 
-Fields marked as required still must have a column present in the CSV, but can be left blank on a row by row basis.
+Fields marked as required must be filled in for every record to be imported.  Other fields still must be present in the CSV, but can have their data left blank.
 
 == Collections: members ==
 
